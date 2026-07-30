@@ -8,3 +8,5 @@ Fourth commit in REMOTE. Demonstrate merge commit in case of fetch command.
 6th commit. To demonstrate git pull --rebase.
 
 7th
+
+Stash.
