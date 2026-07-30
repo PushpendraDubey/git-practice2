@@ -3,3 +3,4 @@ Second Commit.
 Third Commit in Remote Repo. Use Fetch.
 
 Fifth commit in LOCAL. Demonstrate merge commit in case of fetch command.
+Fourth commit in REMOTE. Demonstrate merge commit in case of fetch command.
