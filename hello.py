@@ -1,6 +1,7 @@
 print("Hello World...!!!"+"\n")
 print("a")
 print("b")
+print("c")
 for i in range(1,5):
     print(f"The Number is : {i}")
 
