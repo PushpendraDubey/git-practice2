@@ -10,3 +10,5 @@ Fourth commit in REMOTE. Demonstrate merge commit in case of fetch command.
 7th
 
 Stash.
+
+Rebase.
